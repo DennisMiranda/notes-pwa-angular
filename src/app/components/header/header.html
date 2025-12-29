@@ -1,0 +1,27 @@
+<header class="sticky top-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
+  <div class="container flex items-center justify-between h-16 px-4">
+    <!-- Left -->
+    <div class="flex items-center gap-3">
+      <div
+        class="flex items-center justify-center w-9 h-9 rounded-lg bg-primary text-primary-foreground"
+      >
+        <lucide-icon [img]="stickyNote" class="w-6 h-6" />
+      </div>
+
+      <div>
+        <h1 class="text-lg font-semibold tracking-tight text-foreground">Notas</h1>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div>
+      <button class="p-2">
+        <lucide-icon
+          [img]="connectionService.isOnline() ? online : offline"
+          class="w-6 h-6"
+          [class]="connectionService.isOnline() ? 'text-gray-800' : 'text-gray-300'"
+        />
+      </button>
+    </div>
+  </div>
+</header>
